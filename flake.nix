@@ -53,7 +53,7 @@
           dependencies = [
             "chronos ^>= 1.1"
             "elocrypt ^>= 2.1"
-            "password ^>= 3.0"
+            "password >= 3.0 && < 3.2"
             "polysemy-db"
             "random ^>= 1.2"
             "servant ^>= 0.19"
